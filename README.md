@@ -16,7 +16,7 @@ Give [Claude Code](https://github.com/anthropics/claude-code) the design sheets 
 - **A separate agent checks each modeling step.** One agent makes the part. Another agent checks it with numbers and images.
 - **Made from code, so you can rebuild it.** The same inputs and the same tools version give the same model. On a different kind of CPU, the file can differ slightly.
 
-https://github.com/user-attachments/assets/460a1eaf-0e5b-415b-b4c2-2be483d2c64f
+https://github.com/user-attachments/assets/c2655573-1149-41a0-9f65-04476c421ac6
 
 ```sh
 claude plugin marketplace add elfuse-jp/okuyuki

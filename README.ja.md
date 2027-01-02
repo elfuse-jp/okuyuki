@@ -16,7 +16,7 @@
 - **モデリングの工程ごとに、別のエージェントがチェックします。** パーツを作るエージェントとは別のエージェントが、数値と画像で確かめます。
 - **コードで作るので、同じモデルを作り直せます。** 入力とツールのバージョンが同じなら、同じモデルになります。CPU の種類が違うと、ファイルがわずかに変わることがあります。
 
-https://github.com/user-attachments/assets/460a1eaf-0e5b-415b-b4c2-2be483d2c64f
+https://github.com/user-attachments/assets/c2655573-1149-41a0-9f65-04476c421ac6
 
 ```sh
 claude plugin marketplace add elfuse-jp/okuyuki
