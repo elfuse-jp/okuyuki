@@ -6,6 +6,12 @@ English | [日本語](README.ja.md)
 
 Give [Claude Code](https://github.com/anthropics/claude-code) the design sheets of your character. The `ningyo` plugin turns them into a VRM 1.0 avatar that blinks, talks, smiles and moves in its own way. No drawings yet? Start from an idea.
 
+> **ningyo** · 人形 · [ɲiŋɡʲoː] · *noun, Japanese*
+>
+> A doll. Written with the characters for *person* and *form*: a figure in the form of a person.
+>
+> <sub>Not the *ningyo* of Japanese folklore. That one is a mermaid, and a different word.</sub>
+
 - **No 3D software needed.** You do not need Blender or any other 3D software to make the model.
 - **A separate agent checks each modeling step.** One agent makes the part. Another agent checks it with numbers and images.
 - **Made from code, so you can rebuild it.** The same inputs and the same tools version give the same model. On a different kind of CPU, the file can differ slightly.
